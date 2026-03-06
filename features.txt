@@ -1,0 +1,28 @@
+QUICK SUMMARY   (Last 30 days)
+
+product_id : unique identifier for each product
+sellPrice : the weighted average of the top 2% of selling orders by volume
+sellVolume : sum of item amounts in all sell orders
+sellMovingWeek : the historic transacted selling volume from last 7d + live state
+sellOrders : total numbers of active sell orders on the market
+buyPrice : the weighted average of the top 2% of buying orders by volume.
+buyVolume : sum of item amounts in all buy orders
+buyMovingWeek : the historic transacted buying volume from last 7d + live state
+buyOrders : total numbers of active sell orders on the market
+
+------------------
+    LIVE STATE
+------------------
+BUY SUMMARY     (Top 30 orders)
+
+product_id : unique identifier for each product
+buy_orders: sum of buy orders at price point
+buy_amount : sum of all items in buy order
+buy_pricePerUnit: total numbers of active buy orders in live state
+
+SELL SUMMARY    (Top 30 orders)
+
+product_id : unique identifier for each product
+sell_orders: sum of sell orders at price point
+sell_amount : sum of all items in sell order
+sell_pricePerUnit: total numbers of active sell orders in live state
